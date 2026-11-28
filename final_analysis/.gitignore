@@ -1,0 +1,38 @@
+# ============== macOS ==============
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# ============== Python ==============
+__pycache__/
+*.py[cod]
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# ============== Environnements virtuels ==============
+.venv/
+venv/
+env/
+
+# ============== VS Code ==============
+.vscode/
+
+# ============== Biogeme : on garde les HTML (rapports finaux) ==============
+# mais on ignore les fichiers d'itérations intermédiaires
+*.yaml
+*~*.yaml
+*.pickle
+biogeme.toml
+__*.iter
+*.iter
+
+# ============== Sorties diverses ==============
+*.pstats

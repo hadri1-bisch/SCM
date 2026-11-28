@@ -1,0 +1,14 @@
+question,is_piege,Prix_SM,Qualite_SM,Unicite_SM,Retours_SM,Prix_neuf,Unicite_neuf,Retours_neuf
+1,False,20,Comme neuf,Pièce mainstream,Retours 30j,80,Trouvaille unique,Sans retour
+2,False,40,Comme neuf,Pièce mainstream,Retours 30j,40,Trouvaille unique,Sans retour
+3,False,20,"Bon état, avec traces d'usure visible",Trouvaille unique,Sans retour,80,Pièce mainstream,Retours 30j
+4,False,40,Comme neuf,Pièce mainstream,Sans retour,60,Trouvaille unique,Retours 30j
+5,False,20,"Bon état, avec traces d'usure visible",Pièce mainstream,Retours 30j,80,Trouvaille unique,Sans retour
+6,False,40,Comme neuf,Trouvaille unique,Sans retour,40,Pièce mainstream,Retours 30j
+7,False,40,"Bon état, avec traces d'usure visible",Trouvaille unique,Sans retour,40,Pièce mainstream,Retours 30j
+8,True,60,"Bon état, avec traces d'usure visible",Pièce mainstream,Sans retour,40,Trouvaille unique,Retours 30j
+9,False,20,Comme neuf,Pièce mainstream,Sans retour,80,Trouvaille unique,Retours 30j
+10,False,20,Comme neuf,Trouvaille unique,Sans retour,80,Pièce mainstream,Retours 30j
+11,False,40,"Bon état, avec traces d'usure visible",Pièce mainstream,Retours 30j,60,Trouvaille unique,Retours 30j
+12,False,20,"Bon état, avec traces d'usure visible",Pièce mainstream,Sans retour,80,Trouvaille unique,Retours 30j
+13,False,20,"Bon état, avec traces d'usure visible",Pièce mainstream,Retours 30j,40,Trouvaille unique,Retours 30j

@@ -1,0 +1,13 @@
+,value
+Number of estimated parameters,6.0
+Sample size,1164.0
+Excluded observations,0.0
+Init log likelihood,-681.6767
+Final log likelihood,-681.6767
+Likelihood ratio test for the init. model,-0.0
+Rho-square for the init. model,0.0
+Rho-square-bar for the init. model,-0.0088
+Akaike Information Criterion,1375.353
+Bayesian Information Criterion,1405.711
+Final gradient norm,0.0013085
+Bootstrapping time,None

@@ -1,0 +1,98 @@
+ID,respondent_id,age,genre,region,statut,achete_lui_meme,frequence_achat,revenu_disponible,depense_vetements,a_achete_sm_12m,attitude_ecologie,attitude_impact_env,attitude_effort_conso,attitude_style_identite,attitude_recherche_unicite
+1,0QN8GDP,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,moins de 50.-,Non ,8,6,8,6,3
+2,0QN8PQB,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Tous les mois,500 à 1000 .-,100 à 200.-,Oui,8,8,5,10,7
+3,1Aql0P1,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,50 à 99 .-,Non ,4,0,8,8,8
+4,2E0YgdV,25-34 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,6,3,6,0,7
+5,2EQlEXA,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Non ,4,2,2,2,0
+6,445lZKA,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,moins de 200.-,100 à 200.-,Oui,7,8,9,7,3
+7,44e78Q5,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Non ,8,7,8,7,8
+8,44e7Qrd,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,50 à 99 .-,Oui,7,4,8,9,4
+9,5BRalzo,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,50 à 99 .-,Non ,5,2,2,0,0
+10,5BWZyXP,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,50 à 99 .-,Non ,6,0,4,8,7
+11,68adRoO,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,50 à 99 .-,Oui,5,6,8,8,7
+12,68avGJ5,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,500 à 1000 .-,moins de 50.-,Non ,2,2,6,5,1
+13,7RG05V9,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,50 à 99 .-,Non ,7,2,8,7,0
+14,817G0Ax,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,8,6,8,8,3
+15,817L2Ao,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,500 à 1000 .-,moins de 50.-,Oui,8,6,9,2,1
+16,81OD16O,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,50 à 99 .-,Non ,7,7,8,4,0
+17,81OYyzx,18-24 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Non ,5,3,6,4,2
+18,9qb7dYQ,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Toutes les semaines,,50 à 99 .-,Oui,10,10,10,10,8
+19,9qbRDpY,18-24 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,500 à 1000 .-,50 à 99 .-,Non ,4,2,8,6,1
+20,A71BEPB,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Oui,7,5,9,10,6
+21,A71Bpol,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,moins de 50.-,Oui,9,10,10,8,10
+22,A71plrW,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,4,3,5,2,1
+23,BzvePZ1,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,moins de 200.-,moins de 50.-,Oui,5,1,5,7,7
+24,D4gAPY5,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Non ,5,3,8,7,2
+25,Eky0A6l,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Non ,6,2,5,4,2
+26,EkyN7MA,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,moins de 200.-,50 à 99 .-,Oui,9,7,9,9,9
+27,Ekyl7GB,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,50 à 99 .-,Oui,10,9,10,5,5
+28,Gx8RD1j,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,10,6,10,8,8
+29,Gx8lxY2,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Non ,10,8,10,8,10
+30,Gx8pr8k,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,moins de 50.-,Non ,5,2,7,4,7
+31,GxWE45z,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Tous les mois,500 à 1000 .-,50 à 99 .-,Oui,7,7,9,7,5
+32,GxWVkoQ,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,7,7,8,6,4
+33,J95XPVR,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,50 à 99 .-,Oui,6,3,5,7,0
+34,J95eAG7,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,500 à 1000 .-,50 à 99 .-,Non ,8,6,7,7,0
+35,J97rgM7,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,500 à 1000 .-,50 à 99 .-,Non ,6,4,7,6,8
+36,KYdVo5g,25-34 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,10,10,10,10,8
+37,KYdvKDM,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,50 à 99 .-,Oui,4,2,7,8,3
+38,KYdvgVV,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Non ,7,6,9,10,6
+39,LZ8N4av,18-24 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,100 à 200.-,Oui,8,4,7,9,9
+40,LZRJa92,25-34 ans,Homme,Suisse italienne,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Non ,6,5,7,2,2
+41,LZRPXjG,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,10,10,10,10,10
+42,LZRPj6z,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,100 à 200.-,Oui,8,5,7,10,3
+43,LZlx2GG,18-24 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,200 à 499 .-,100 à 200.-,Non ,8,3,6,7,6
+44,NpGXLbb,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,500 à 1000 .-,moins de 50.-,Oui,8,6,7,7,6
+45,NpGbo6l,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,50 à 99 .-,Non ,4,2,4,7,2
+46,ODvZObR,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,500 à 1000 .-,moins de 50.-,Oui,7,8,8,2,2
+47,ODvZrM8,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,4,7,9,9,7
+48,PdVbBO1,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,moins de 200.-,50 à 99 .-,Oui,6,4,6,9,7
+49,QKGJ7dl,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,7,5,4,7,6
+50,QKPvaX7,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,500 à 1000 .-,50 à 99 .-,Oui,10,9,4,10,10
+51,RGE0LLd,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Tous les mois,500 à 1000 .-,100 à 200.-,Oui,10,8,8,6,9
+52,RGEvgVP,18-24 ans,Femme,Suisse alémanique,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,7,4,9,8,8
+53,RGpqLLl,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,6,1,7,10,10
+54,VL29vey,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,,Oui,7,6,7,10,8
+55,VL2bR66,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Non ,9,5,10,0,0
+56,VL2vd0g,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,moins de 50.-,Oui,9,9,9,8,5
+57,VL2zZME,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Oui,7,7,10,7,10
+58,VLg76dy,18-24 ans,,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,moins de 200.-,50 à 99 .-,Non ,5,2,3,3,3
+59,WOyWldk,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Tous les mois,500 à 1000 .-,100 à 200.-,Non ,3,3,2,8,1
+60,XxX6R6Y,18-24 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Non ,6,4,10,3,0
+61,Zj0q1k0,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,50 à 99 .-,Non ,3,2,5,4,5
+62,ZjqOLyB,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,50 à 99 .-,Oui,10,10,10,5,2
+63,ZjqvLP5,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,100 à 200.-,Non ,3,2,5,8,6
+64,aQVJoNZ,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,500 à 1000 .-,50 à 99 .-,Oui,7,5,6,8,7
+65,aQVq2Rq,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,6,6,7,5,3
+66,b5bKDj1,18-24 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,7,6,7,7,2
+67,dWrGVxq,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,100 à 200.-,Non ,5,2,6,6,3
+68,dWrGvKr,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,moins de 50.-,Oui,10,10,10,8,5
+69,eq4Gy2E,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Tous les mois,500 à 1000 .-,100 à 200.-,Non ,1,0,2,8,6
+70,eq4O5M0,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Oui,8,8,8,10,8
+71,eqkr62O,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,50 à 99 .-,Non ,7,3,5,6,3
+72,gD2lMdN,18-24 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,500 à 1000 .-,50 à 99 .-,Non ,7,2,6,8,4
+73,ja15NeY,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Oui,5,5,7,5,7
+74,lbJ6XQV,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,500 à 1000 .-,moins de 50.-,Oui,6,6,7,7,5
+75,lbJ6zao,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,100 à 200.-,Oui,8,7,10,10,7
+76,lbQ2G6N,25-34 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,500 à 1000 .-,moins de 50.-,Non ,4,1,3,2,0
+77,obWL0q5,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,50 à 99 .-,Non ,4,2,4,4,2
+78,obXKP7O,18-24 ans,Femme,Suisse romande,Jeune actif/active,Oui,Tous les mois,500 à 1000 .-,plus de 200.-,Oui,5,2,4,10,5
+79,obXKpxN,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Tous les mois,moins de 200.-,50 à 99 .-,Non ,7,5,6,10,5
+80,obXzzgV,25-34 ans,Homme,Suisse alémanique,Jeune actif/active,Oui,Quelques fois par an,Plus de 1000.-,50 à 99 .-,Non ,7,2,8,6,2
+81,pb8oe9y,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,moins de 200.-,50 à 99 .-,Oui,5,6,7,8,3
+82,pbg7K2P,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,8,5,10,5,0
+83,q40ogGY,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,3,0,2,4,0
+84,q46qe78,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,10,10,10,4,4
+85,rj7Qq5l,25-34 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,50 à 99 .-,Oui,8,2,5,7,8
+86,rj7XbNX,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Oui,9,8,9,4,5
+87,rjzGMp2,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,500 à 1000 .-,moins de 50.-,Non ,7,4,9,8,1
+88,rjzJoDN,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,7,5,8,3,0
+89,rjzLpoo,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Tous les mois,200 à 499 .-,50 à 99 .-,Oui,5,4,7,7,5
+90,rjzdKlR,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Non ,5,4,8,5,3
+91,rjzkjr5,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,50 à 99 .-,Oui,7,6,7,8,8
+92,vGoEpPD,25-34 ans,Femme,Suisse romande,Jeune actif/active,Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Non ,7,4,9,9,9
+93,xXK7EOG,18-24 ans,Homme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Non ,7,3,5,2,4
+94,xXO47Jd,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,5,3,4,1,0
+95,xXO4gX5,25-34 ans,Homme,Suisse romande,Jeune actif/active,Oui,Tous les mois,Plus de 1000.-,50 à 99 .-,Non ,6,2,2,9,1
+96,xXOJa5k,25-34 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,moins de 200.-,moins de 50.-,Oui,10,4,7,4,1
+97,xXORryJ,18-24 ans,Femme,Suisse romande,Étudiant(e),Oui,Quelques fois par an,200 à 499 .-,moins de 50.-,Oui,8,6,10,9,7

@@ -1,0 +1,20 @@
+Modele,Attribut,Beta,p_value,Significatif_5pct,WTP_CHF
+MNL de base,Qualité : Comme neuf (vs usure visible),0.9968,0.0,Oui,24.83
+MNL de base,Unicité : Trouvaille unique (vs mainstream),0.5395,0.0,Oui,13.44
+MNL de base,Constante Seconde Main (décote de base),-1.3823,0.0005,Oui,-34.44
+MNL de base,Retours 30j Seconde Main (non signif.),-0.0117,0.9659,Non,-0.29
+MNL de base,Retours 30j Neuf (non signif.),0.4181,0.12,Non,10.42
+Panel Logit,Qualité : Comme neuf (vs usure visible),1.2678,0.0,Oui,24.53
+Panel Logit,Unicité : Trouvaille unique (vs mainstream),0.6882,0.0,Oui,13.32
+Panel Logit,Constante Seconde Main (décote de base),-1.7785,0.0001,Oui,-34.41
+Panel Logit,Retours 30j Seconde Main (non signif.),-0.0224,0.9317,Non,-0.43
+Panel Logit,Retours 30j Neuf (non signif.),0.5438,0.0631,Non,10.52
+"Panel + Interactions (profil moyen, z=0)",Qualité : Comme neuf (vs usure visible),1.3813,0.0,Oui,29.49
+"Panel + Interactions (profil moyen, z=0)",Unicité : Trouvaille unique (vs mainstream),0.7527,0.0,Oui,16.07
+"Panel + Interactions (profil moyen, z=0)",Constante Seconde Main (décote de base),-2.1788,0.0,Oui,-46.51
+"Panel + Interactions (profil moyen, z=0)",Retours 30j Seconde Main (non signif.),0.0909,0.7491,Non,1.94
+"Panel + Interactions (profil moyen, z=0)",Retours 30j Neuf (non signif.),0.4727,0.1303,Non,10.09
+Panel + Interactions (par profil),Unicité — Faible recherche d'unicité (-1 SD),0.2165,0.0,Oui,4.62
+Panel + Interactions (par profil),Unicité — Recherche d'unicité moyenne (0 SD),0.7527,0.0,Oui,16.07
+Panel + Interactions (par profil),Unicité — Forte recherche d'unicité (+1 SD),1.2889,0.0,Oui,27.51
+Panel + Interactions (par profil),Réduction décote SM par +1 SD d'impact env. à l'achat,0.5261,0.0196,Oui,11.23

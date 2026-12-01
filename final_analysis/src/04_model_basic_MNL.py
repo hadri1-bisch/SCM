@@ -83,7 +83,13 @@ av = {1: AV_1, 2: AV_2}
 # ------------------------------------------------------------------
 logprob = loglogit(V, av, CHOICE)
 biogeme = bio.BIOGEME(database, logprob)
+biogeme.calculate_null_loglikelihood(av)
 biogeme.model_name = str(OUTPUT_DIR / "model_basic_MNL")
+
+iter_file = ITER_DIR / "model_basic_MNL.iter"
+if iter_file.exists():
+    iter_file.unlink()
+
 results = biogeme.estimate()
 
 # ------------------------------------------------------------------

@@ -13,5 +13,5 @@ Rho-square for the init. model,0.196
 Rho-square-bar for the init. model,0.188
 Akaike Information Criterion,1309.841
 Bayesian Information Criterion,1340.199
-Final gradient norm,0.00011535
+Final gradient norm,0.0030105
 Bootstrapping time,None

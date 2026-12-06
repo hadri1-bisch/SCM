@@ -33,7 +33,7 @@ PROC_DIR = Path("data/proccessed")
 RESULTS_DIR = Path("results")
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
-N_DRAWS = 1000  # Nombre de tirages Monte Carlo par individu
+N_DRAWS = 2000  # Nombre de tirages Monte Carlo par individu
 
 # ------------------------------------------------------------------
 # 1. CHARGEMENT ET DÉCLARATION PANEL

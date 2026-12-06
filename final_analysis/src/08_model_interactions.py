@@ -201,11 +201,16 @@ for key, df_part in betas_dict.items():
     safe_key = key.replace(" ", "_").lower()
     df_part.to_csv(RESULTS_DIR / f"model_interactions_{safe_key}.csv")
 
+panel_stats = pd.read_csv(RESULTS_DIR / "model_panel_general_statistics.csv", index_col=0)["value"]
+ll_panel_base = float(panel_stats["final_log_likelihood"])
+k_panel_base = int(panel_stats["n_parameters"])
+aic_panel_base = float(panel_stats["aic"])
+bic_panel_base = float(panel_stats["bic"])
+
 ll_null = n_obs * np.log(0.5)
-ll_panel_base = -592.5985
 ll_inter = float(results.final_log_likelihood)
 k_inter = int(results.number_of_free_parameters)
-df_diff = k_inter - 7
+df_diff = k_inter - k_panel_base
 
 rho2 = 1.0 - (ll_inter / ll_null)
 rho2_bar = 1.0 - ((ll_inter - k_inter) / ll_null)
@@ -217,12 +222,12 @@ lrt_pval = 1.0 - chi2.cdf(lrt_stat, df=df_diff)
 
 print("\n--- QUALITÉ D'AJUSTEMENT & COMPARAISON PANEL DE BASE ---")
 print(f"Null Log-Likelihood          : {ll_null:.4f}")
-print(f"Final LL (Panel base)        : {ll_panel_base:.4f} (k = 7)")
+print(f"Final LL (Panel base)        : {ll_panel_base:.4f} (k = {k_panel_base})")
 print(f"Final LL (Panel Interactions): {ll_inter:.4f} (k = {k_inter})")
 print(f"Rho-square                   : {rho2:.4f}")
 print(f"Rho-square-bar               : {rho2_bar:.4f}")
-print(f"AIC                          : {aic:.2f} (vs 1199.20 pour Panel base)")
-print(f"BIC                          : {bic:.2f} (vs 1234.61 pour Panel base)")
+print(f"AIC                          : {aic:.2f} (vs {aic_panel_base:.2f} pour Panel base)")
+print(f"BIC                          : {bic:.2f} (vs {bic_panel_base:.2f} pour Panel base)")
 print(f"LRT vs Panel base ({df_diff} ddl)    : {lrt_stat:.2f} (p-value = {lrt_pval:.4e})")
 
 summary_stats = pd.Series(

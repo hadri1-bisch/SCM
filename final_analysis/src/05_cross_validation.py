@@ -74,6 +74,7 @@ def build_utility_expressions():
 # ------------------------------------------------------------------
 # 4. BOUCLE DE CROSS-VALIDATION
 # ------------------------------------------------------------------
+
 fold_results = []
 fold_betas_list = []
 
@@ -99,6 +100,11 @@ for k in range(K_FOLDS):
     biogeme_train = bio.BIOGEME(database_train, logprob_train)
     biogeme_train.calculate_null_loglikelihood(av)
     biogeme_train.model_name = str(OUTPUT_DIR / f"cv_fold{k}_train")
+
+    iter_file = ITER_DIR / f"cv_fold{k}_train.iter"
+    if iter_file.exists():
+        iter_file.unlink()
+
     results_train = biogeme_train.estimate()
 
     beta_values = results_train.get_beta_values()
@@ -162,7 +168,6 @@ for k in range(K_FOLDS):
     })
     print(f"Log-vraisemblance test (fold {k+1}) : {test_loglike:.2f} "
           f"({test_loglike/n_test_obs:.4f} / observation)")
-
 # ------------------------------------------------------------------
 # 5. RÉSUMÉ
 # ------------------------------------------------------------------

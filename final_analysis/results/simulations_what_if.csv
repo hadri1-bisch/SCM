@@ -1,8 +1,8 @@
 Scenario,Prix_SM_CHF,Part_SM_pct,Part_Neuf_pct,Gain_vs_Ref_pts
-"1. Référence (SM 40 CHF, usure, mainstream, sans retour)",40,27.0,73.0,0.0
-2. Baisse prix modérée (SM 30 CHF),30,35.6,64.4,8.5
-3. Baisse prix forte (SM 20 CHF),20,45.0,55.0,17.9
-4. Qualité 'Comme neuf' (SM 40 CHF),40,49.4,50.6,22.3
-5. Pièce 'Trouvaille unique' (SM 40 CHF),40,38.6,61.4,11.6
-6. Qualité + Unicité (SM 40 CHF),40,62.1,37.9,35.1
-"7. Scénario optimal (SM 20 CHF, Comme neuf, Unique)",20,78.5,21.5,51.5
+"1. Baseline (SH 40 CHF, visible wear, mainstream, no returns)",40,27.4,72.6,0.0
+2. Moderate price cut (SH 30 CHF),30,36.0,64.0,8.6
+3. Strong price cut (SH 20 CHF),20,45.4,54.6,18.0
+4. 'Like new' condition (SH 40 CHF),40,49.8,50.2,22.4
+5. 'Unique find' piece (SH 40 CHF),40,39.0,61.0,11.7
+6. 'Like new' + 'Unique find' (SH 40 CHF),40,62.6,37.4,35.2
+"7. Optimal offer (SH 20 CHF, like new, unique find)",20,78.9,21.1,51.5

@@ -14,7 +14,7 @@ import biogeme.biogeme as bio
 from biogeme.expressions import (
     Beta,
     Variable,
-    bioDraws,
+    Draws,
     MonteCarlo,
     PanelLikelihoodTrajectory,
     log,
@@ -68,7 +68,7 @@ Retours_neuf = Variable("Retours_neuf")
 # ------------------------------------------------------------------
 asc_sm = Beta("ASC_SM", -1.38, None, None, 0)
 sigma_sm = Beta("SIGMA_SM", 1.0, None, None, 0)
-asc_sm_rnd = asc_sm + sigma_sm * bioDraws("ASC_SM_RND", "NORMAL")
+asc_sm_rnd = asc_sm + sigma_sm * Draws("ASC_SM_RND", "NORMAL")
 
 beta_prix = Beta("B_PRIX", -0.04, None, None, 0)
 beta_qualite = Beta("B_QUALITE", 1.0, None, None, 0)
@@ -126,10 +126,16 @@ for key, df_part in betas_dict.items():
     df_part.to_csv(RESULTS_DIR / f"model_panel_{safe_key}.csv")
 
 # Statistiques globales & Likelihood Ratio Test vs MNL plat
+mnl_stats = pd.read_csv(RESULTS_DIR / "model_basic_general_statistics.csv", index_col=0)["value"]
+ll_mnl = float(mnl_stats["Final log likelihood"])
+k_mnl = int(float(mnl_stats["Number of estimated parameters"]))
+aic_mnl = float(mnl_stats["Akaike Information Criterion"])
+bic_mnl = float(mnl_stats["Bayesian Information Criterion"])
+
 ll_null = n_obs * np.log(0.5)
-ll_mnl = -648.9204
 ll_panel = float(results.final_log_likelihood)
 k_panel = int(results.number_of_free_parameters)
+df_diff = k_panel - k_mnl
 
 rho2 = 1.0 - (ll_panel / ll_null)
 rho2_bar = 1.0 - ((ll_panel - k_panel) / ll_null)
@@ -137,17 +143,17 @@ aic = 2 * k_panel - 2 * ll_panel
 bic = k_panel * np.log(n_obs) - 2 * ll_panel
 
 lrt_stat = 2 * (ll_panel - ll_mnl)
-lrt_pval = 1.0 - chi2.cdf(lrt_stat, df=1)
+lrt_pval = 1.0 - chi2.cdf(lrt_stat, df=df_diff)
 
 print("\n--- QUALITÉ D'AJUSTEMENT & COMPARAISON MNL ---")
 print(f"Null Log-Likelihood   : {ll_null:.4f}")
-print(f"Final LL (MNL base)   : {ll_mnl:.4f} (k = 6)")
+print(f"Final LL (MNL base)   : {ll_mnl:.4f} (k = {k_mnl})")
 print(f"Final LL (Panel Logit): {ll_panel:.4f} (k = {k_panel})")
 print(f"Rho-square            : {rho2:.4f}")
 print(f"Rho-square-bar        : {rho2_bar:.4f}")
-print(f"AIC                   : {aic:.2f} (vs 1309.84 pour MNL)")
-print(f"BIC                   : {bic:.2f} (vs 1340.20 pour MNL)")
-print(f"LRT vs MNL (1 ddl)    : {lrt_stat:.2f} (p-value = {lrt_pval:.4e})")
+print(f"AIC                   : {aic:.2f} (vs {aic_mnl:.2f} pour MNL)")
+print(f"BIC                   : {bic:.2f} (vs {bic_mnl:.2f} pour MNL)")
+print(f"LRT vs MNL ({df_diff} ddl)    : {lrt_stat:.2f} (p-value = {lrt_pval:.4e})")
 
 summary_stats = pd.Series(
     {

@@ -146,15 +146,16 @@ def prob_sm_panel(prix_sm, qualite_sm, unicite_sm, retours_sm,
     probs = 1.0 / (1.0 + np.exp(-diff))
     return float(probs.mean() * 100.0)
 
-# Référence Neuf fixe : Pull neuf à 60 CHF, Pièce mainstream, Retours 30j
+
+# Fixed New benchmark: New sweater at 60 CHF, Mainstream piece, 30-day returns
 scenarios = [
-    ("1. Référence (SM 40 CHF, usure, mainstream, sans retour)", 40, 1, 1, 1),
-    ("2. Baisse prix modérée (SM 30 CHF)",                       30, 1, 1, 1),
-    ("3. Baisse prix forte (SM 20 CHF)",                         20, 1, 1, 1),
-    ("4. Qualité 'Comme neuf' (SM 40 CHF)",                      40, 2, 1, 1),
-    ("5. Pièce 'Trouvaille unique' (SM 40 CHF)",                 40, 1, 2, 1),
-    ("6. Qualité + Unicité (SM 40 CHF)",                         40, 2, 2, 1),
-    ("7. Scénario optimal (SM 20 CHF, Comme neuf, Unique)",      20, 2, 2, 1),
+    ("1. Baseline (SH 40 CHF, visible wear, mainstream, no returns)", 40, 1, 1, 1),
+    ("2. Moderate price cut (SH 30 CHF)",                              30, 1, 1, 1),
+    ("3. Strong price cut (SH 20 CHF)",                                20, 1, 1, 1),
+    ("4. 'Like new' condition (SH 40 CHF)",                            40, 2, 1, 1),
+    ("5. 'Unique find' piece (SH 40 CHF)",                             40, 1, 2, 1),
+    ("6. 'Like new' + 'Unique find' (SH 40 CHF)",                      40, 2, 2, 1),
+    ("7. Optimal offer (SH 20 CHF, like new, unique find)",            20, 2, 2, 1),
 ]
 
 sim_rows = []
@@ -243,7 +244,7 @@ med_impact = df_demo["attitude_impact_env"].median()
 med_unic = df_demo["attitude_recherche_unicite"].median()
 
 subgroups = {
-    "Échantillon complet (n=97)": df_demo,
+    f"Full sample (n={len(df_demo)})": df_demo,
     f"Impact env. faible (<= {med_impact:.0f}/10)": df_demo[df_demo["attitude_impact_env"] <= med_impact],
     f"Impact env. élevé (> {med_impact:.0f}/10)": df_demo[df_demo["attitude_impact_env"] > med_impact],
     f"Recherche unicité faible (<= {med_unic:.0f}/10)": df_demo[df_demo["attitude_recherche_unicite"] <= med_unic],
@@ -270,40 +271,43 @@ print("\n==== PARTS DE MARCHÉ SECONDE MAIN PAR PROFIL (Énumération sur les 97
 print(df_prof.to_string(index=False))
 
 # ------------------------------------------------------------------
-# 5. GRAPHIQUES POUR LE RAPPORT
+# 5. PLOTS FOR THE REPORT
 # ------------------------------------------------------------------
-# Graphique 1 : Barres horizontales des scénarios What-If
+# Plot 1: Horizontal bar chart of What-If scenarios
 plt.figure(figsize=(10, 5.5))
 colors = ["#95A5A6"] + ["#4C72B0"] * 5 + ["#55A868"]
 bars = plt.barh(df_sim["Scenario"][::-1], df_sim["Part_SM_pct"][::-1], color=colors[::-1])
-plt.axvline(50, color="#C44E52", linestyle="--", linewidth=1.2, label="Seuil de parité (50 %)")
+plt.axvline(50, color="#C44E52", linestyle="--", linewidth=1.2, label="Parity threshold (50%)")
 for bar in bars:
     w = bar.get_width()
-    plt.text(w + 1.2, bar.get_y() + bar.get_height() / 2, f"{w:.1f} %", va="center", fontsize=9.5)
+    plt.text(w + 1.2, bar.get_y() + bar.get_height() / 2, f"{w:.1f}%", va="center", fontsize=9.5)
 plt.xlim(0, 100)
-plt.xlabel("Part de marché prédite — Seconde Main (%)")
-plt.title("Simulations What-If : part de marché de la Seconde Main\n(face à un pull Neuf à 60 CHF, mainstream, retours 30j)")
+plt.xlabel("Predicted Second-Hand Market Share (%)")
+plt.title("What-If Simulations: Second-Hand Market Share\n(vs. New Sweater at 60 CHF, Mainstream, 30-Day Returns)")
 plt.legend(loc="lower right")
 plt.tight_layout()
-plt.savefig(RESULTS_DIR / "simulation_scenarios_plot.png", dpi=150)
+plt.savefig(RESULTS_DIR / "simulation_scenarios_plot.png", dpi=300, bbox_inches="tight")
 plt.close()
 
-# Graphique 2 : Courbe de sensibilité au prix (Bon état vs Comme neuf vs Comme neuf + Unique)
+# Plot 2: Price sensitivity curve (Good condition vs. Like new vs. Like new + Unique find)
 prix_grid = np.arange(15, 65, 5)
 curve_usure = [prob_sm_panel(p, 1, 1, 1) for p in prix_grid]
 curve_neuf = [prob_sm_panel(p, 2, 1, 1) for p in prix_grid]
 curve_combo = [prob_sm_panel(p, 2, 2, 1) for p in prix_grid]
 
 plt.figure(figsize=(9, 5.5))
-plt.plot(prix_grid, curve_usure, marker="o", linewidth=2, label="SM : Bon état (traces d'usure) + Mainstream")
-plt.plot(prix_grid, curve_neuf, marker="s", linewidth=2, label="SM : Comme neuf + Mainstream")
-plt.plot(prix_grid, curve_combo, marker="^", linewidth=2, label="SM : Comme neuf + Trouvaille unique")
-plt.axhline(50, color="#C44E52", linestyle="--", linewidth=1.1, label="Parité (50 %)")
-plt.xlabel("Prix du pull de Seconde Main (CHF)")
-plt.ylabel("Part de marché prédite — Seconde Main (%)")
-plt.title("Impact du prix et des attributs sur le choix de la Seconde Main\n(face à un pull Neuf à 60 CHF, mainstream, retours 30j)")
+plt.plot(prix_grid, curve_usure, marker="o", linewidth=2, label="SH: Good condition (visible wear) + Mainstream")
+plt.plot(prix_grid, curve_neuf, marker="s", linewidth=2, label="SH: Like new + Mainstream")
+plt.plot(prix_grid, curve_combo, marker="^", linewidth=2, label="SH: Like new + Unique find")
+plt.axhline(50, color="#C44E52", linestyle="--", linewidth=1.1, label="Parity (50%)")
+plt.xlabel("Second-Hand Sweater Price (CHF)")
+plt.ylabel("Predicted Second-Hand Market Share (%)")
+plt.title("Impact of Price and Product Attributes on Second-Hand Choice\n(vs. New Sweater at 60 CHF, Mainstream, 30-Day Returns)")
 plt.ylim(0, 100)
 plt.grid(True, linestyle=":", alpha=0.6)
 plt.legend()
 plt.tight_layout()
-plt.savefig(RESULTS_DIR / "simulation_price_curve_plot.png", dpi=150)
+plt.savefig(RESULTS_DIR / "simulation_price_curve_plot.png", dpi=300, bbox_inches="tight")
+plt.close()
+
+print(f"\nCSV tables and PNG plots saved in: {RESULTS_DIR.resolve()}")
